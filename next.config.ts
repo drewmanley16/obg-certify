@@ -1,7 +1,16 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  serverExternalPackages: [
+    "@prisma/client",
+    "@prisma/adapter-libsql",
+    "@libsql/client",
+    "better-sqlite3",
+    "@prisma/adapter-better-sqlite3",
+  ],
+  turbopack: {
+    root: __dirname,
+  },
 };
 
 export default nextConfig;
